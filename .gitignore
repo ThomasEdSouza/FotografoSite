@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtualenv
+venv/
+
+# VSCode
+.vscode/
+
+# Banco local (se usar sqlite no futuro)
+*.db
